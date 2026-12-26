@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7eaff"/><stop offset="1" stop-color="#e1fbff"/></linearGradient>
+<linearGradient id="board" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#708bff"/><stop offset="1" stop-color="#4866ea"/></linearGradient>
+<g id="face"><g fill="#452744"><ellipse cx="-7.5" cy="-1.5" rx="2" ry="3"/><ellipse cx="7.5" cy="-1.5" rx="2" ry="3"/></g><path d="M-3.5 3Q0 8 3.5 3" fill="none" stroke="#452744" stroke-width="2" stroke-linecap="round"/></g>
+<circle id="slot" r="25" fill="#2b48a8"/>
+</defs>
+<rect width="300" height="300" fill="url(#sky)"/>
+<path fill="#8ee6ac" d="M0 250Q150 205 300 250V300H0Z"/>
+<rect x="28" y="74" width="244" height="196" rx="30" fill="#203fa6"/>
+<rect x="28" y="62" width="244" height="196" rx="30" fill="url(#board)"/>
+<g transform="translate(74 104)"><use href="#slot"/><use href="#slot" x="76"/><use href="#slot" x="152"/><use href="#slot" y="56"/><use href="#slot" x="152" y="56"/></g>
+<g transform="translate(74 216)"><circle cy="2" r="24" fill="#ce314c"/><circle r="24" fill="#ff535f"/><use href="#face" transform="scale(1.25)"/></g>
+<g transform="translate(74 160)"><circle cy="2" r="24" fill="#ce314c"/><circle r="24" fill="#ff535f"/><use href="#face" transform="scale(1.25)"/></g>
+<g transform="translate(150 216)"><circle cy="2" r="24" fill="#ed951d"/><circle r="24" fill="#ffcf30"/><use href="#face" transform="scale(1.25)"/></g>
+<g transform="translate(150 160)"><circle cy="2" r="24" fill="#12a777"/><circle r="24" fill="#36da96"/><use href="#face" transform="scale(1.25)"/></g>
+<g transform="translate(226 216)"><circle cy="2" r="24" fill="#128cd4"/><circle r="24" fill="#31c5ff"/><use href="#face" transform="scale(1.25)"/></g>
+<g transform="translate(226 160)"><circle cy="2" r="24" fill="#8752da"/><circle r="24" fill="#b481ff"/><use href="#face" transform="scale(1.25)"/></g>
+<g transform="translate(150 34) rotate(-8)"><circle cy="2" r="26" fill="#e15a21"/><circle r="26" fill="#ff8937"/><use href="#face" transform="scale(1.35)"/></g>
+<path d="M0 -12Q2 -2 11 0Q2 2 0 12Q-2 2 -11 0Q-2 -2 0 -12" fill="#fffdf0" transform="translate(206 30)"/>
+<path d="M0 -8Q1.5 -1.5 8 0Q1.5 1.5 0 8Q-1.5 1.5 -8 0Q-1.5 -1.5 0 -8" fill="#fffdf0" transform="translate(92 22)"/>
+</svg>
